@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Home - E-Learning Platform</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-image: url('https://i.pinimg.com/736x/c2/26/48/c22648ceb5a6f1a45742c2a9890f5c34.jpg');
+      background-repeat: no-repeat;
+      background-size: cover;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+    }
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+    p {
+      font-size: 1.2em;
+      max-width: 500px;
+      margin-bottom: 30px;
+    }
+
+    .button-container {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+      flex-wrap: wrap; 
+    }
+    button {
+      background: white;
+      color: black;
+      font-weight: bold;
+      font-size: 1.1em;
+      padding: 12px 28px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s, color 0.2s;
+    }
+    button:hover {
+      background: #e5e5e5;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Welcome to Our E‑Learning Platform</h1>
+  <p>Learn and teach with ease — Students and Instructors can collaborate, share, and grow together.</p>
+
+
+  <div class="button-container">
+    <button onclick="window.location.href='student registration.html'">I'm a student</button>
+    <button onclick="window.location.href='instructor registration.html'">I'm a Instructor</button>
+  </div>
+
+</body>
+</html>

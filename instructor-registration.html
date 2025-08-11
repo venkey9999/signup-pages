@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Become an Instructor | LearnHub</title>
+    <link rel="stylesheet" href="instructor-registration.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">Learning</div>
+           
+        </header>
+       
+        <div class="signup-container">
+            <div class="signup-form">
+                <h1>Become an Instructor</h1>
+                <p class="subheading">Share your knowledge and earn money by teaching what you love.</p>
+               
+                <div class="social-login">
+                    <button class="social-btn">
+                        <img src="https://cdn-icons-png.flaticon.com/512/2991/2991148.png" alt="Google">
+                        Continue with Google
+                    </button>
+                    <button class="social-btn">
+                        <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook">
+                        Continue with Facebook
+                    </button>
+                </div>
+               
+                <div class="divider">
+                    <span>or sign up with email</span>
+                </div>
+               
+                <form id="instructorSignupForm">
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" name="fullName" required>
+                    </div>
+                   
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                   
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" required minlength="8">
+                    </div>
+                   
+                    <div class="form-group">
+                        <label for="expertise">Primary Area of Expertise</label>
+                        <select id="expertise" name="expertise" required>
+                            <option value="">Select your expertise</option>
+                            <option value="web-development">Web Development</option>
+                            <option value="data-science">Data Science</option>
+                            <option value="business">Business</option>
+                            <option value="design">Design</option>
+                            <option value="marketing">Marketing</option>
+                            <option value="photography">Photography</option>
+                            <option value="music">Music</option>
+                            <option value="health">Health & Fitness</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                   
+                    <div class="form-group">
+                        <label for="bio">Professional Bio</label>
+                        <textarea id="bio" name="bio" placeholder="Tell us about your professional background and teaching experience"></textarea>
+                    </div>
+                   
+                    <div class="form-group">
+                        <label>Profile Picture</label>
+                        <div class="file-upload">
+                            <label for="profilePic" class="file-upload-label">Choose File</label>
+                            <input type="file" id="profilePic" name="profilePic" accept="image/*">
+                            <span class="file-name">No file chosen</span>
+                        </div>
+                    </div>
+                   
+                    <div class="form-group">
+                        <label for="linkedin">LinkedIn Profile (optional)</label>
+                        <input type="url" id="linkedin" name="linkedin" placeholder="https://linkedin.com/in/yourprofile">
+                    </div>
+                   
+                    <div class="form-group">
+                        <label for="website">Personal Website (optional)</label>
+                        <input type="url" id="website" name="website" placeholder="https://yourwebsite.com">
+                    </div>
+                   
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms">I agree to the Terms of Service and Privacy Policy</label>
+                    </div>
+                   
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="marketing" name="marketing">
+                        <label for="marketing">I want to receive marketing emails from LearnHub</label>
+                    </div>
+                   
+                    <button type="submit" class="btn btn-accent" style="width: 100%;">Apply to Become an Instructor</button>
+                </form>
+            </div>
+           
+            <div class="signup-benefits">
+                <h1>Why Teach With Us?</h1>
+                <p>Join our community of expert instructors and reach millions of learners worldwide.</p>
+               
+                <div class="benefit-item">
+                    <div class="benefit-icon">💰</div>
+                    <div class="benefit-content">
+                        <h3>Earn Money</h3>
+                        <p>Get paid monthly for the courses you create. Top instructors earn $10,000+ per month.</p>
+                    </div>
+                </div>
+               
+                <div class="benefit-item">
+                    <div class="benefit-icon">🌍</div>
+                    <div class="benefit-content">
+                        <h3>Reach Students Worldwide</h3>
+                        <p>Our platform has students from over 180 countries ready to learn from you.</p>
+                    </div>
+                </div>
+               
+                <div class="benefit-item">
+                    <div class="benefit-icon">🛠️</div>
+                    <div class="benefit-content">
+                        <h3>Powerful Tools</h3>
+                        <p>Our instructor dashboard makes it easy to create, manage, and promote your courses.</p>
+                    </div>
+                </div>
+               
+                <div class="benefit-item">
+                    <div class="benefit-icon">👩‍🏫</div>
+                    <div class="benefit-content">
+                        <h3>Support & Community</h3>
+                        <p>Access our instructor community and get support from our team when you need it.</p>
+                    </div>
+                </div>
+               
+                <div class="benefit-item">
+                    <div class="benefit-icon">📈</div>
+                    <div class="benefit-content">
+                        <h3>Grow Your Brand</h3>
+                        <p>Establish yourself as an expert and grow your personal brand.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+       
+       
+    </div>
+   
+    <script>
+        // Simple JavaScript for file upload display
+        document.getElementById('profilePic').addEventListener('change', function(e) {
+            const fileName = e.target.files[0] ? e.target.files[0].name : 'No file chosen';
+            document.querySelector('.file-name').textContent = fileName;
+        });
+       
+        // Form submission handling
+        document.getElementById('instructorSignupForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            // Here you would typically send the form data to your server
+            alert('Application submitted! We will review your information and get back to you soon.');
+            this.reset();
+            document.querySelector('.file-name').textContent = 'No file chosen';
+        });
+    </script>
+</body>
+</html>
